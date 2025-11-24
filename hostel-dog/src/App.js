@@ -1,24 +1,20 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from "react";
+import "./App.css";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <div className="app">
+      {/* Navbar */}
+       <nav className="navbar">
+          <a href="#hero"> <img src={logo} alt="Logo" className="logo-img" /> </a>
+            <ul> 
+              <li><a href="#sobre">Sobre</a></li>
+              <li><a href="#servicos">Serviços</a></li>
+              <li><a href="#avaliacoes">Avaliações</a></li> 
+              <li><a href="#contato">Contato</a></li> 
+            </ul> 
+        </nav>
+      </div>
   );
 }
 
