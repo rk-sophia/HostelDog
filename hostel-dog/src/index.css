@@ -11,3 +11,7 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+html {
+  scroll-padding-top: 120px; /* evita cortar o título das seções */
+  scroll-behavior: smooth;
+}
